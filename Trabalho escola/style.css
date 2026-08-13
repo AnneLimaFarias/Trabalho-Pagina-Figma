@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.inria-serif-regular {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.inknut-antiqua-regular {
+  font-family: "Inknut Antiqua", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+
+:root {
+    --verde-escuro: #0B4634;
+    --laranja: #D97724;
+    --cinza-texto: #555;
+    --borda-card: #E0E0E0;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #fff;
+}
+
+.logo-img {
+    width: 35.32px;
+    height: 32.3px;
+    object-fit: contain;    
+    vertical-align: middle; 
+    margin-right: 8px;     
+}
+
+.logo {
+    font-size: 47px;
+    font-family: "Inria Serif", serif;
+    font-weight: bold;
+    color: var(--verde-escuro);
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--verde-escuro);
+    margin-left: 25px;
+    font-weight: 500;
+    font-family: "Inknut Antiqua", serif;
+}
+
+.btn-entrar {
+    background-color: var(--laranja);
+    color: #fff;
+    padding: 8px 25px;
+    border-radius: 20px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 8%;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    color: var(--verde-escuro);
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    color: #000;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.btn-catalogo {
+    background-color: var(--laranja);
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.produtos-section {
+    padding: 40px 8%;
+}
+
+.produtos-section h2 {
+    color: var(--verde-escuro);
+    font-size: 20px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 280px;
+    border: 2px solid var(--borda-card);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-img img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--verde-escuro);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--cinza-texto);
+    font-size: 14px;
+    margin-bottom: 20px;
+    min-height: 40px;
+}
+
+.btn-orcamento {
+    background-color: var(--laranja);
+    color: white;
+    text-decoration: none;
+    width: 90%;
+    padding: 10px 0;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    display: block;
+}
+
+.footer {
+    background-color: var(--verde-escuro);
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 8%;
+    margin-top: 50px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer .texto-principal {
+    font-size: 23.09px;
+    font-weight: bold;
+}
+
+.footer .texto-contato {
+    font-size: 23.09px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer .icone-contato {
+    height: 24px;
+    width: auto;
+}
+
+
+.footer .redes-titulo {
+    font-size: 23.09px;
+}
